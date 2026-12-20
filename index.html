@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+
+    <nav>
+
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Rechercher un plat...">
+            <button onclick="searchFood()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <ul>
+            <li><a href="#acc">Accueil</a></li>
+            <li><a href="cont.html">Contact</a></li>
+            <li><a href="#min">Menu</a></li>
+            <li>
+                <a href="#" class="cart" onclick="toggleCart(event)">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div id="acc" class="home">
+        <div class="well">
+            <img class="logo" src="./img/Logo2.png" alt="">
+            <h2>Bienvenue chez FLAMEX ! Nous vous proposons de délicieux fast-foods,
+                 préparés avec des ingrédients frais et une passion pour le bon goût.
+            </h2>
+            
+        </div>
+        
+    </div>
+
+
+
+    <div  class="rest">
+        
+    </div>
+
+
+    <div id="min" class="icons">
+            <div>
+                <a href="#burgers"><img class="ic" src="./icons/burger2.svg" alt=""></a>
+                <h3>Burgers</h3>
+            </div>
+
+            <div>
+                <a href="#pizz"><img class="ic" src="./icons/pizza7.svg" alt=""></a>
+                <h3>Pizza</h3>
+            </div>
+
+            <div>
+                <a href="#san"><img class="ic" src="./icons/sand2.svg" alt=""></a>
+                <h3>Sandwichs</h3>
+            </div>
+
+            <div>
+                <a href="#pou"><img class="ic" src="./icons/chicken2.svg" alt=""></a>
+                <h3>Poulet</h3>
+            </div>
+
+            <div>
+                <a href="#boiss"><img class="ic" src="./icons/drink2.svg" alt=""></a>
+                <h3>Boissons</h3>
+            </div>
+
+            <div>
+                <a href="#sala"><img class="ic" src="./icons/salad.svg" alt=""></a>
+                <h3>Salades</h3>
+            </div>
+    </div>
+
+    <div id="burgers" class="bur">
+
+    </div>
+
+    <div class="menu">
+
+
+            <div class="card">
+                <img class="hmm" src="./img/crispy.jpg" alt="">
+                <div class="foood">
+                    <h3>Crispy Burger </h3>
+                    <div class="prlus">
+                        <h3 class="prix">250da</h3>
+                        <button onclick="ajoutPanier(this)" class="add">+</button>
+                    
+                    </div>
+
+                </div>
+           
+            </div>
+
+            <div class="card">
+                <img class="hmm" src="./img/doublecrispy.jpg" alt="">
+                <div class="foood">
+                    <h3>doublecrispy Burger</h3>
+                    <div class="prlus">
+                        <h3 class="prix">250da</h3>
+                        <button onclick="ajoutPanier(this)" class="add">+</button>
+                    </div>
+                </div>
+           
+            </div>
+
+
+        <div class="card">
+            <img class="hmm" src="./img/smush.jpg" alt="">
+            <div class="foood">
+                <h3>Smush Burger </h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/doubleslash.avif" alt="">
+            <div class="foood">
+                <h3>DoubleSmush Burger </h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/simple.jpg" alt="">
+            <div class="foood">
+                <h3>Simple Burger </h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/mushroom burg.jpg" alt="">
+            <div class="foood">
+                <h3>Mushroom Burger </h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+ 
+    </div>
+
+    <div id="pizz" class="pizz">
+
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img class="hmm" src="./img/buffalochiken pizza.jpg" alt="">
+            <div class="foood">
+                <h3>Buffalochiken</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/margherita pizza.jpg" alt="">
+            <div class="foood">
+                <h3>Margherita</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/pizza biruny.jpg" alt="">
+            <div class="foood">
+                <h3>Biruny</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/pizza vege1.jpg" alt="">
+            <div class="foood">
+                <h3>Vegetable</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/pizza4.jpg" alt="">
+            <div class="foood">
+                <h3>4 fromages</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/pizzasimple.jpg" alt="">
+            <div class="foood">
+                <h3>Simple Pizza</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+    </div>
+
+    <div id="san" class="sand">
+
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img class="hmm" src="./img/shawerma légumes.jpg" alt="">
+            <div class="foood">
+                <h3>Vegetabla Shawerma</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/shawerma poulé.jpg" alt="">
+            <div class="foood">
+                <h3>Poulé Shawerma</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/shawerma viande.jpg" alt="">
+            <div class="foood">
+                <h3>Viande Shawerma</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/spicyshaw.jpg" alt="">
+            <div class="foood">
+                <h3>Spicy Shawerma</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/tacoviande.jpg" alt="">
+            <div class="foood">
+                <h3>Tacos Viande</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/tacospoulé.jpg" alt="">
+            <div class="foood">
+                <h3>Tacos Poulé</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+    </div>
+
+    <div id="pou" class="poul">
+
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img class="hmm" src="./img/crispypoulet.jpg" alt="">
+            <div class="foood">
+                <h3>Poulet Crispy</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img//fingers.jpg" alt="">
+            <div class="foood">
+                <h3>Dois Poulet</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img//spicypoulet.jpg" alt="">
+            <div class="foood">
+                <h3>Spicy Poulé</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/petitpoulet.jpg" alt="">
+            <div class="foood">
+                <h3>Petit Poulé</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/pouletroti.jpg" alt="">
+            <div class="foood">
+                <h3>Poulet Roti</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/poulet farci.jpg" alt="">
+            <div class="foood">
+                <h3>Poulet Farci</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+    </div>
+
+    <div id="boiss" class="drink">
+
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img class="hmm" src="./img/cocacola.jpg" alt="">
+            <div class="foood">
+                <h3>Coca Cola</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/sprite.jpg" alt="">
+            <div class="foood">
+                <h3>Sprite</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/citron.jpg" alt="">
+            <div class="foood">
+                <h3>Citron</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img//d'orange.jpg" alt="">
+            <div class="foood">
+                <h3>Orangina juis</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/jufraise.jpg" alt="">
+            <div class="foood">
+                <h3>Fraise</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/moji.avif" alt="">
+            <div class="foood">
+                <h3>Mojito</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+
+    </div>
+
+    <div id="sala" class="sal">
+
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img class="hmm" src="./img/caesar.jpg" alt="">
+            <div class="foood">
+                <h3>Caesar</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img//greek.jpg" alt="">
+            <div class="foood">
+                <h3>Greek Salade</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/nicoid.jpg" alt="">
+            <div class="foood">
+                <h3>Nicoid Salade</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/eggsalade.jpg" alt="">
+            <div class="foood">
+                <h3>Egg Salade</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/pastasalade.jpg" alt="">
+            <div class="foood">
+                <h3>Pasta Salade</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="card">
+            <img class="hmm" src="./img/saladefruit.jpg" alt="">
+            <div class="foood">
+                <h3>Salade Fruits</h3>
+                <div class="prlus">
+                    <h3 class="prix">250da</h3>
+                    <button onclick="ajoutPanier(this)" class="add">+</button>
+                </div>
+            </div>
+           
+        </div>
+    </div>
+
+    <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+        <h3>Mon panier</h3>
+        <button class="close-cart" onclick="toggleCart(event)">✕</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+        <h3>Total : <span id="cart-total">0</span> da</h3>
+        <button class="clear-cart" onclick="viderPanier()">Vider le panier</button>
+    </div>
+</div>
+
+
+<footer>
+        <ul>
+            <li>
+            <i class="fa-solid fa-truck"></i>
+                Free Shipping
+            </li>
+
+            <li>
+                <i class="fa-solid fa-money-bill-wave"></i>
+                Secure Payment
+            </li>
+        </ul>
+</footer>
+
+
+<script src="./main.js"></script>
+
+</body>
+</html>
